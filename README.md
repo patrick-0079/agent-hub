@@ -365,3 +365,7 @@ cargo run -- --scan-json > snapshot.json
 | M5 | 本地统一网关（OpenAI 兼容 proxy）：用量统计、Key 轮换、故障切换 |
 
 详见 [docs/design/PLAN.md](docs/design/PLAN.md)。
+
+## 许可证
+
+AgentHub 的原创代码和文档采用 [MITNC-1.0](LICENSE)。第三方依赖沿用各自的许可证。

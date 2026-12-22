@@ -1,6 +1,7 @@
 {
   "name": "agenthub",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "version": "0.1.0",
   "description": "AgentHub - unified environment manager for AI agents (providers, skills, MCP, npm, python envs)",
   "type": "module",
